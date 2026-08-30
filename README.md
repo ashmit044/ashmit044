@@ -60,15 +60,6 @@ I am a passionate **Computer Science & Engineering (AI & ML)** student dedicated
 
 ---
 
-## 📈 GitHub Activity & Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ashmit044&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Ashmit's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashmit044&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-</p>
-
----
-
 <p align="center">
   <i>"Code, learn, iterate, repeat."</i><br/>
   ⭐ Feel free to explore my repositories, open an issue, or connect!
