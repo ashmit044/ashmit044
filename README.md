@@ -26,8 +26,8 @@ I am a passionate **Computer Science & Engineering (AI & ML)** student dedicated
 ## 📂 Categorized Portfolio Projects
 
 ### 🤖 Generative AI & Vector Search (RAG)
-* **[PaperMind AI](https://github.com/ashmit044/papermind-ai)** — *Academic Research Digest, Local RAG Q&A & Knowledge Graph Synthesizer*  
-  Parses academic PDFs into semantic text chunks, builds dense FAISS vector indices using `sentence-transformers`, provides grounded Q&A with page citations, and extracts interactive NetworkX/Plotly concept graphs.
+* **[PaperMind AI](https://github.com/ashmit044/papermind-ai)** — *Academic Research Workspace with Citation-Grounded RAG*<br/>
+  Parses academic PDFs, combines FAISS and BM25 retrieval, answers with page citations, compares multiple papers, checks claims against retrieved evidence, and extracts interactive concept graphs.
 
 ---
 
@@ -43,7 +43,11 @@ I am a passionate **Computer Science & Engineering (AI & ML)** student dedicated
 * **[Tip & Bill Splitter](https://github.com/ashmit044/tip-calculator)** — *Streamlit Web App & CLI Bill Calculator*  
   Calculates restaurant tips, sales tax, total bills, and individual payment splits per person with itemized metrics.
 * **[Flashcard Quiz CLI](https://github.com/ashmit044/flashcard-quiz-cli)** — *Terminal Flashcard Quiz Engine*  
-  Interactive CLI tool for CS students to study Python, AI, and ML terms using custom JSON flashcard decks and quiz score history.
+  Interactive CLI tool for CS students to study Python, AI, and ML terms using custom JSON decks, quiz history, and due-card spaced repetition.
+
+### 🔐 Developer Security
+* **[EnvGuard](https://github.com/ashmit044/envguard)** — *Git-aware Environment File Protection*<br/>
+  Cross-platform CLI and reusable GitHub Action that detect tracked or unignored local dotenv files without reading their contents.
 
 ---
 
