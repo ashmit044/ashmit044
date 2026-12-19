@@ -1,52 +1,126 @@
-# Ashmit Vohra
+<div align="center">
 
-I build small ML systems that can explain themselves.
+<img width="100%" src="assets/hero.svg" alt="Ashmit Vohra — systems that show their work, with his projects mapped in orbit around a core" />
+
+<sub><a href="#systems">SYSTEMS</a> &nbsp;·&nbsp; <a href="#operating-principles">PRINCIPLES</a> &nbsp;·&nbsp; <a href="#stack">STACK</a></sub>
+
+</div>
 
 I'm a Computer Science (AI & ML) student in India. Most of my projects start with the same irritation: a model gives an answer, but not the reason. So I keep building the version that shows its work — citations, decision paths, the exact words that tipped a classification, the last cent in a split bill.
 
-```text
-messy input  →  a small system  →  an answer you can interrogate
-```
-
 Lately that means retrieval-augmented generation, NLP, and model interpretability. I'm currently digging into vector database optimization and attention mechanisms, usually by building something until it breaks in an instructive way.
 
-## Questions I've built things to answer
+<img width="100%" src="assets/signal.svg" alt="Signal path: input, retrieve, reason, cite, answer" />
 
-**Can a research paper answer back?**
-[PaperMind AI](https://github.com/ashmit044/papermind-ai) — parses academic PDFs, retrieves with FAISS + BM25, and answers with page-level citations. It can also compare papers, check claims against the evidence it found, and draw concept graphs. Summaries are easy; grounded answers are the interesting part.
+## Systems
 
-**Why did the model call this spam?**
-[Spam Email Detector](https://github.com/ashmit044/spam-email-detector) — TF-IDF + Naive Bayes in a Streamlit app, with the spam-leaning and ham-leaning words laid out so the verdict isn't a black box.
+Each one starts as a question. Expand a module to see how it answers.
 
-**What would have to change for this student to pass?**
-[Student Pass/Fail Predictor](https://github.com/ashmit044/student-pass-fail-predictor) — a Decision Tree you can actually read, with eligibility rules kept separate from the model and every prediction explained by its thresholds.
+<details>
+<summary><b>PaperMind AI</b> — can a research paper answer back?</summary>
+<br />
 
-**Did I just commit my `.env`?**
-[EnvGuard](https://github.com/ashmit044/envguard) — a Git pre-commit guard and GitHub Action that catches tracked or unignored environment files without ever reading what's inside them.
+Parses academic PDFs, retrieves with FAISS + BM25, and answers with page-level citations. It can also compare papers, check claims against the evidence it found, and draw concept graphs. Summaries are easy; grounded answers are the interesting part.
 
-**What breaks when people browse differently?**
-[modecheck](https://github.com/ashmit044/modecheck) — local Playwright stress tests for narrow screens, dark mode, reduced motion, and forced colors. The parts of a page that quietly disappear at desktop defaults.
+<a href="https://github.com/ashmit044/papermind-ai">Open repository →</a>
 
-**Can a habit tracker feel like a place?**
-[HabitForge](https://github.com/ashmit044/habit-forge) — habits earn progress across five evolving virtual realms, from a garden to a space colony. Less streak guilt, more world-building.
+</details>
 
-**Can my terminal make me remember things?**
-[Flashcard Quiz CLI](https://github.com/ashmit044/flashcard-quiz-cli) — CS, AI, and ML flashcards with custom JSON decks and SM-2 spaced repetition. No account, no feed, just due cards.
+<details>
+<summary><b>Spam Email Detector</b> — why did the model call this spam?</summary>
+<br />
 
-**Who owes what, exactly?**
-[Tip & Bill Splitter](https://github.com/ashmit044/tip-calculator) — splits restaurant bills down to the last cent, including uneven shares. Rounding errors are where friendships go to die.
+TF-IDF + Naive Bayes in a Streamlit app, with the spam-leaning and ham-leaning words laid out so the verdict isn't a black box.
 
-## How I like to build
+<a href="https://github.com/ashmit044/spam-email-detector">Open repository →</a>
 
-- **Citations over confidence.** If a system can't point to its evidence, it's guessing with good posture.
-- **Small and runnable beats grand and theoretical.** A CLI that works today teaches more than an architecture diagram.
-- **Local where it counts.** Papers, env files, and accessibility tests shouldn't need to leave your machine to be useful.
-- **Exactness is a feature.** The last cent, the page number, the threshold — details are the product.
+</details>
 
-## Tools I reach for
+<details>
+<summary><b>Student Pass/Fail Predictor</b> — what would have to change to pass?</summary>
+<br />
 
-Python most days, with PyTorch and Scikit-Learn for models, Sentence-Transformers and FAISS for retrieval, Streamlit when something needs a face quickly, and Typer/Rich when it belongs in a terminal. Pandas, NumPy, NetworkX, Plotly, and Matplotlib for looking at data; Docker and GitHub Actions for shipping it without drama. SQL and HTML/CSS when the job calls for them.
+A Decision Tree you can actually read, with eligibility rules kept separate from the model and every prediction explained by its thresholds.
+
+<a href="https://github.com/ashmit044/student-pass-fail-predictor">Open repository →</a>
+
+</details>
+
+<details>
+<summary><b>EnvGuard</b> — did I just commit my <code>.env</code>?</summary>
+<br />
+
+A Git pre-commit guard and reusable GitHub Action that catch tracked or unignored environment files — without ever reading what's inside them.
+
+<a href="https://github.com/ashmit044/envguard">Open repository →</a>
+
+</details>
+
+<details>
+<summary><b>modecheck</b> — what breaks when people browse differently?</summary>
+<br />
+
+Local Playwright stress tests for narrow screens, dark mode, reduced motion, and forced colors. The parts of a page that quietly disappear at desktop defaults.
+
+<a href="https://github.com/ashmit044/modecheck">Open repository →</a>
+
+</details>
+
+<details>
+<summary><b>HabitForge</b> — can a habit tracker feel like a place?</summary>
+<br />
+
+Habits earn progress across five evolving virtual realms, from a garden to a space colony. Less streak guilt, more world-building.
+
+<a href="https://github.com/ashmit044/habit-forge">Open repository →</a>
+
+</details>
+
+<details>
+<summary><b>Flashcard Quiz CLI</b> — can my terminal make me remember things?</summary>
+<br />
+
+CS, AI, and ML flashcards with custom JSON decks and SM-2 spaced repetition. No account, no feed, just due cards.
+
+<a href="https://github.com/ashmit044/flashcard-quiz-cli">Open repository →</a>
+
+</details>
+
+<details>
+<summary><b>Tip &amp; Bill Splitter</b> — who owes what, exactly?</summary>
+<br />
+
+Splits restaurant bills down to the last cent, including uneven shares. Rounding errors are where friendships go to die.
+
+<a href="https://github.com/ashmit044/tip-calculator">Open repository →</a>
+
+</details>
+
+## Operating principles
+
+> **Citations over confidence.** If a system can't point to its evidence, it's guessing with good posture.
+
+> **Small and runnable beats grand and theoretical.** A CLI that works today teaches more than an architecture diagram.
+
+> **Local where it counts.** Papers, env files, and accessibility tests shouldn't need to leave your machine to be useful.
+
+> **Exactness is a feature.** The last cent, the page number, the threshold — details are the product.
+
+## Stack
+
+```text
+models      PyTorch · Scikit-Learn · Sentence-Transformers
+retrieval   FAISS · BM25 · PyMuPDF
+interfaces  Streamlit · Typer · Rich
+data        Pandas · NumPy · NetworkX · Plotly · Matplotlib
+shipping    Docker · GitHub Actions · Git
+also        Python 3.12+ · SQL · HTML/CSS · TypeScript · Playwright
+```
 
 ---
 
-If something here breaks in an interesting way, open an issue — that's usually where the next project starts.
+<div align="center">
+
+<sub>IF SOMETHING HERE BREAKS IN AN INTERESTING WAY, OPEN AN ISSUE — THAT'S USUALLY WHERE THE NEXT PROJECT STARTS.</sub>
+
+</div>
