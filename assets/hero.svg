@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Ashmit Vohra — systems that show their work. A map of his projects orbiting a core.">
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#101a2e" stroke-width="1"/>
+      <path d="M40 0H0V40" fill="none" stroke="#161B22" stroke-width="1"/>
     </pattern>
     <radialGradient id="glow" cx="73%" cy="50%" r="55%">
-      <stop offset="0%" stop-color="#164e63" stop-opacity="0.55"/>
-      <stop offset="55%" stop-color="#1e1b4b" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#05070d" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#78350F" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#451A03" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="100%" stop-color="#a5f3fc"/>
+      <stop offset="0%" stop-color="#E6EDF3"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
     </linearGradient>
   </defs>
 
-  <rect width="1200" height="440" fill="#05070d"/>
+  <rect width="1200" height="440" fill="#0D1117"/>
   <rect width="1200" height="440" fill="url(#grid)"/>
   <rect width="1200" height="440" fill="url(#glow)"/>
 
   <!-- HUD corner brackets -->
-  <g fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.65">
+  <g fill="none" stroke="#F59E0B" stroke-width="2" opacity="0.65">
     <path d="M24 52V24h28"/>
     <path d="M1148 24h28v28"/>
     <path d="M1176 388v28h-28"/>
@@ -27,7 +27,7 @@
   </g>
 
   <!-- scattered registration marks -->
-  <g stroke="#334155" stroke-width="1.5">
+  <g stroke="#30363D" stroke-width="1.5">
     <path d="M520 66v14M513 73h14"/>
     <path d="M612 356v14M605 363h14"/>
     <path d="M470 214v12M464 220h12"/>
@@ -35,34 +35,34 @@
 
   <!-- left: identity -->
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-    <text x="64" y="82" font-size="13" letter-spacing="5" fill="#22d3ee">ASHMIT044 // PROFILE.SYS</text>
+    <text x="64" y="82" font-size="13" letter-spacing="5" fill="#F59E0B">ASHMIT044 // PROFILE.SYS</text>
     <text x="62" y="152" font-size="58" font-weight="700" letter-spacing="2" fill="url(#name)">ASHMIT</text>
     <text x="62" y="214" font-size="58" font-weight="700" letter-spacing="2" fill="url(#name)">VOHRA</text>
-    <line x1="64" y1="240" x2="372" y2="240" stroke="#22d3ee" stroke-width="2"/>
-    <line x1="372" y1="240" x2="420" y2="240" stroke="#a78bfa" stroke-width="2"/>
-    <text x="64" y="278" font-size="20" fill="#e2e8f0">Systems that show their work.</text>
-    <text x="64" y="308" font-size="14" fill="#94a3b8">ML · NLP · RAG — built to be interrogated,</text>
-    <text x="64" y="330" font-size="14" fill="#94a3b8">not just believed.</text>
+    <line x1="64" y1="240" x2="372" y2="240" stroke="#F59E0B" stroke-width="2"/>
+    <line x1="372" y1="240" x2="420" y2="240" stroke="#D97706" stroke-width="2"/>
+    <text x="64" y="278" font-size="20" fill="#C9D1D9">Systems that show their work.</text>
+    <text x="64" y="308" font-size="14" fill="#8B949E">ML · NLP · RAG — built to be interrogated,</text>
+    <text x="64" y="330" font-size="14" fill="#8B949E">not just believed.</text>
 
-    <circle cx="70" cy="382" r="5" fill="#4ade80">
+    <circle cx="70" cy="382" r="5" fill="#F59E0B">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="86" y="387" font-size="12" letter-spacing="3" fill="#cbd5e1">STATUS: BUILDING</text>
-    <text x="64" y="410" font-size="11" letter-spacing="3" fill="#64748b">INDIA · CS (AI &amp; ML)</text>
+    <text x="86" y="387" font-size="12" letter-spacing="3" fill="#C9D1D9">STATUS: BUILDING</text>
+    <text x="64" y="410" font-size="11" letter-spacing="3" fill="#6E7681">INDIA · CS (AI &amp; ML)</text>
   </g>
 
   <!-- right: project orbit map -->
   <g>
-    <circle cx="880" cy="220" r="164" fill="none" stroke="#1e293b" stroke-width="1"/>
-    <circle cx="880" cy="220" r="118" fill="none" stroke="#164e63" stroke-width="1" stroke-dasharray="3 7" opacity="0.8">
+    <circle cx="880" cy="220" r="164" fill="none" stroke="#21262D" stroke-width="1"/>
+    <circle cx="880" cy="220" r="118" fill="none" stroke="#78350F" stroke-width="1" stroke-dasharray="3 7" opacity="0.8">
       <animateTransform attributeName="transform" type="rotate" from="0 880 220" to="360 880 220" dur="70s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="880" cy="220" r="72" fill="none" stroke="#312e81" stroke-width="1" stroke-dasharray="2 6" opacity="0.9">
+    <circle cx="880" cy="220" r="72" fill="none" stroke="#451A03" stroke-width="1" stroke-dasharray="2 6" opacity="0.9">
       <animateTransform attributeName="transform" type="rotate" from="360 880 220" to="0 880 220" dur="50s" repeatCount="indefinite"/>
     </circle>
 
     <!-- spokes -->
-    <g stroke="#155e75" stroke-width="1" stroke-dasharray="4 6" opacity="0.75">
+    <g stroke="#78350F" stroke-width="1" stroke-dasharray="4 6" opacity="0.75">
       <line x1="880" y1="220" x2="880" y2="64"/>
       <line x1="880" y1="220" x2="1022" y2="138"/>
       <line x1="880" y1="220" x2="1022" y2="302"/>
@@ -73,44 +73,44 @@
     </g>
 
     <!-- core -->
-    <circle cx="880" cy="220" r="46" fill="none" stroke="#22d3ee" stroke-width="1" opacity="0.5">
+    <circle cx="880" cy="220" r="46" fill="none" stroke="#F59E0B" stroke-width="1" opacity="0.5">
       <animate attributeName="r" values="46;56;46" dur="3.2s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.5;0.08;0.5" dur="3.2s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="880" cy="220" r="44" fill="#070d1a" stroke="#22d3ee" stroke-width="1.5"/>
-    <circle cx="880" cy="220" r="33" fill="none" stroke="#a78bfa" stroke-width="1" stroke-dasharray="4 5">
+    <circle cx="880" cy="220" r="44" fill="#111827" stroke="#F59E0B" stroke-width="1.5"/>
+    <circle cx="880" cy="220" r="33" fill="none" stroke="#D97706" stroke-width="1" stroke-dasharray="4 5">
       <animateTransform attributeName="transform" type="rotate" from="0 880 220" to="360 880 220" dur="24s" repeatCount="indefinite"/>
     </circle>
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">
-      <text x="880" y="226" font-size="19" font-weight="700" letter-spacing="2" fill="#f8fafc">A·V</text>
-      <text x="880" y="244" font-size="8" letter-spacing="4" fill="#67e8f9">CORE</text>
+      <text x="880" y="226" font-size="19" font-weight="700" letter-spacing="2" fill="#E6EDF3">A·V</text>
+      <text x="880" y="244" font-size="8" letter-spacing="4" fill="#FCD34D">CORE</text>
     </g>
 
     <!-- nodes -->
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-      <circle cx="880" cy="64" r="6" fill="#05070d" stroke="#22d3ee" stroke-width="2"/>
-      <text x="880" y="44" text-anchor="middle" font-size="15" font-weight="700" fill="#f1f5f9">PaperMind AI</text>
-      <text x="880" y="86" text-anchor="middle" font-size="9" letter-spacing="3" fill="#67e8f9">RAG · CITATIONS</text>
+      <circle cx="880" cy="64" r="6" fill="#0D1117" stroke="#F59E0B" stroke-width="2"/>
+      <text x="880" y="44" text-anchor="middle" font-size="15" font-weight="700" fill="#E6EDF3">PaperMind AI</text>
+      <text x="880" y="86" text-anchor="middle" font-size="9" letter-spacing="3" fill="#FCD34D">RAG · CITATIONS</text>
 
-      <circle cx="1022" cy="138" r="6" fill="#05070d" stroke="#4ade80" stroke-width="2"/>
-      <text x="1040" y="136" font-size="15" font-weight="700" fill="#f1f5f9">EnvGuard</text>
-      <text x="1040" y="154" font-size="9" letter-spacing="3" fill="#86efac">GIT GUARD</text>
+      <circle cx="1022" cy="138" r="6" fill="#0D1117" stroke="#F59E0B" stroke-width="2"/>
+      <text x="1040" y="136" font-size="15" font-weight="700" fill="#E6EDF3">EnvGuard</text>
+      <text x="1040" y="154" font-size="9" letter-spacing="3" fill="#FCD34D">GIT GUARD</text>
 
-      <circle cx="1022" cy="302" r="6" fill="#05070d" stroke="#facc15" stroke-width="2"/>
-      <text x="1040" y="300" font-size="15" font-weight="700" fill="#f1f5f9">modecheck</text>
+      <circle cx="1022" cy="302" r="6" fill="#0D1117" stroke="#FBBF24" stroke-width="2"/>
+      <text x="1040" y="300" font-size="15" font-weight="700" fill="#E6EDF3">modecheck</text>
       <text x="1040" y="318" font-size="9" letter-spacing="3" fill="#fde68a">A11Y MODES</text>
 
-      <circle cx="880" cy="376" r="6" fill="#05070d" stroke="#a78bfa" stroke-width="2"/>
-      <text x="880" y="404" text-anchor="middle" font-size="15" font-weight="700" fill="#f1f5f9">HabitForge</text>
-      <text x="880" y="356" text-anchor="middle" font-size="9" letter-spacing="3" fill="#c4b5fd">VIRTUAL REALMS</text>
+      <circle cx="880" cy="376" r="6" fill="#0D1117" stroke="#D97706" stroke-width="2"/>
+      <text x="880" y="404" text-anchor="middle" font-size="15" font-weight="700" fill="#E6EDF3">HabitForge</text>
+      <text x="880" y="356" text-anchor="middle" font-size="9" letter-spacing="3" fill="#FCD34D">VIRTUAL REALMS</text>
 
-      <circle cx="738" cy="302" r="6" fill="#05070d" stroke="#fb7185" stroke-width="2"/>
-      <text x="720" y="300" text-anchor="end" font-size="15" font-weight="700" fill="#f1f5f9">Flashcards</text>
-      <text x="720" y="318" text-anchor="end" font-size="9" letter-spacing="3" fill="#fda4af">SPACED REPETITION</text>
+      <circle cx="738" cy="302" r="6" fill="#0D1117" stroke="#D97706" stroke-width="2"/>
+      <text x="720" y="300" text-anchor="end" font-size="15" font-weight="700" fill="#E6EDF3">Flashcards</text>
+      <text x="720" y="318" text-anchor="end" font-size="9" letter-spacing="3" fill="#FCD34D">SPACED REPETITION</text>
 
-      <circle cx="738" cy="138" r="6" fill="#05070d" stroke="#38bdf8" stroke-width="2"/>
-      <text x="720" y="136" text-anchor="end" font-size="15" font-weight="700" fill="#f1f5f9">Spam Detector</text>
-      <text x="720" y="154" text-anchor="end" font-size="9" letter-spacing="3" fill="#7dd3fc">NLP, EXPLAINED</text>
+      <circle cx="738" cy="138" r="6" fill="#0D1117" stroke="#FCD34D" stroke-width="2"/>
+      <text x="720" y="136" text-anchor="end" font-size="15" font-weight="700" fill="#E6EDF3">Spam Detector</text>
+      <text x="720" y="154" text-anchor="end" font-size="9" letter-spacing="3" fill="#FCD34D">NLP, EXPLAINED</text>
     </g>
   </g>
 </svg>
