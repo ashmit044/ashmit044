@@ -1,46 +1,66 @@
-# Hi, I'm Ashmit
+<div align="center">
 
-**Computer Science (AI & ML) student building practical Python, machine-learning, and RAG tools.**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:1E3A8A,100:7C3AED&height=190&section=header&text=ASHMIT%20VOHRA&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20%C2%B7%20PYTHON%20%C2%B7%20RAG%20SYSTEMS&descAlignY=60&descSize=15" alt="Ashmit Vohra — AI / ML, Python, RAG systems" />
 
-<p align="left">
-  <a href="https://github.com/ashmit044"><img src="https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-blue?style=flat-square&logo=python&logoColor=white" alt="Focus AI/ML" /></a>
-  <a href="https://github.com/ashmit044"><img src="https://img.shields.io/badge/Primary%20Language-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></a>
-  <a href="https://github.com/ashmit044"><img src="https://img.shields.io/badge/Status-Actively%20Building%20%26%20Learning-green?style=flat-square" alt="Status" /></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+practical+AI+systems;Machine+Learning+%C2%B7+NLP+%C2%B7+RAG;Turning+research+into+runnable+tools" alt="Building practical AI systems" />
 
-I like taking ideas from papers and core CS concepts and turning them into things you can actually run — interactive web apps, CLIs, and small developer tools. My current focus is machine learning, natural language processing, and retrieval-augmented generation, and I'm actively learning about vector database optimization, attention mechanisms, and model interpretability.
+<br />
 
-**Primary stack:** Python · Scikit-Learn · PyTorch · Streamlit · FAISS · Sentence-Transformers · Pandas · NumPy
+<a href="https://github.com/ashmit044"><img src="https://img.shields.io/badge/FOCUS-AI%20%26%20MACHINE%20LEARNING-0F172A?style=flat-square&logo=python&logoColor=38BDF8" alt="Focus: AI and Machine Learning" /></a>
+<a href="https://github.com/ashmit044"><img src="https://img.shields.io/badge/PRIMARY-PYTHON-0F172A?style=flat-square&logo=python&logoColor=FACC15" alt="Primary language: Python" /></a>
+<a href="https://github.com/ashmit044"><img src="https://img.shields.io/badge/STATUS-BUILDING%20%26%20LEARNING-0F172A?style=flat-square&logo=githubactions&logoColor=4ADE80" alt="Status: Building and Learning" /></a>
+<a href="https://github.com/ashmit044?tab=followers"><img src="https://img.shields.io/github/followers/ashmit044?style=flat-square&color=0F172A&labelColor=0F172A&logo=github&logoColor=FFFFFF" alt="GitHub followers" /></a>
 
-## 📂 Categorized Portfolio Projects
-
-### 🤖 Generative AI & Vector Search (RAG)
-* **[PaperMind AI](https://github.com/ashmit044/papermind-ai)** — *Academic Research Workspace with Citation-Grounded RAG*<br/>
-  Parses academic PDFs, combines FAISS and BM25 retrieval, answers with page citations, compares multiple papers, checks claims against retrieved evidence, and extracts interactive concept graphs.
+</div>
 
 ---
 
-### 🧠 Machine Learning & NLP
-* **[Spam Email Detector](https://github.com/ashmit044/spam-email-detector)** — *SMS & Email Spam Classification Web App*  
-  Built with Scikit-Learn (TF-IDF vectorization + Multinomial Naive Bayes) featuring a Streamlit web interface for real-time text probability evaluation.
-* **[Student Pass/Fail Predictor](https://github.com/ashmit044/student-pass-fail-predictor)** — *Academic Performance Decision Tree Classifier*  
-  Predicts student pass/fail outcomes using Decision Trees with minimum academic eligibility rule enforcement and interactive parameter sliders.
+## `01 // ABOUT`
+
+Computer Science (AI & ML) student building practical Python, machine-learning, and RAG tools. I like taking ideas from papers and core CS concepts and turning them into things you can actually run — interactive web apps, CLIs, and small developer tools.
+
+```yaml
+name: Ashmit Vohra
+focus:
+  - Machine Learning
+  - Natural Language Processing
+  - Retrieval-Augmented Generation
+currently_exploring:
+  - Vector database optimization
+  - Attention mechanisms
+  - Model interpretability
+building: Runnable apps, CLIs, and developer tools
+```
 
 ---
 
-### 🛠️ Python Utilities & Tools
-* **[Tip & Bill Splitter](https://github.com/ashmit044/tip-calculator)** — *Streamlit Web App & CLI Bill Calculator*  
-  Calculates restaurant tips, sales tax, total bills, and individual payment splits per person with itemized metrics.
-* **[Flashcard Quiz CLI](https://github.com/ashmit044/flashcard-quiz-cli)** — *Terminal Flashcard Quiz Engine*  
-  Interactive CLI tool for CS students to study Python, AI, and ML terms using custom JSON decks, quiz history, and due-card spaced repetition.
+## `02 // SELECTED WORK`
 
-### 🔐 Developer Security
-* **[EnvGuard](https://github.com/ashmit044/envguard)** — *Git-aware Environment File Protection*<br/>
-  Cross-platform CLI and reusable GitHub Action that detect tracked or unignored local dotenv files without reading their contents.
+| Project | What it does |
+|---|---|
+| **[PaperMind AI](https://github.com/ashmit044/papermind-ai)** | Academic research workspace with citation-grounded RAG — parses PDFs, combines FAISS + BM25 retrieval, answers with page citations, compares papers, checks claims, and extracts concept graphs. |
+| **[Spam Email Detector](https://github.com/ashmit044/spam-email-detector)** | SMS and email spam classification with TF-IDF + Multinomial Naive Bayes, served through a Streamlit interface for real-time probability evaluation. |
+| **[Student Pass/Fail Predictor](https://github.com/ashmit044/student-pass-fail-predictor)** | Decision Tree classifier for student outcomes, with academic eligibility rules and interactive parameter sliders. |
+| **[EnvGuard](https://github.com/ashmit044/envguard)** | Cross-platform CLI and reusable GitHub Action that detect tracked or unignored local dotenv files — without reading their contents. |
+| **[Flashcard Quiz CLI](https://github.com/ashmit044/flashcard-quiz-cli)** | Terminal flashcard engine for Python, AI, and ML terms, with custom JSON decks, quiz history, and spaced repetition. |
+| **[Tip & Bill Splitter](https://github.com/ashmit044/tip-calculator)** | Streamlit web app and CLI for tips, sales tax, totals, and exact per-person bill splits. |
 
 ---
 
-## 🧰 Tech Stack & Tools
+## `03 // STACK`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=FACC15" alt="Python" />
+<img src="https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Scikit--Learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="Scikit-Learn" />
+<img src="https://img.shields.io/badge/Streamlit-0F172A?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-0F172A?style=flat-square&logo=githubactions&logoColor=4ADE80" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="SQL" />
+<img src="https://img.shields.io/badge/HTML%2FCSS-0F172A?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML and CSS" />
+
+</div>
 
 | Domain | Technologies |
 |---|---|
@@ -53,7 +73,12 @@ I like taking ideas from papers and core CS concepts and turning them into thing
 
 ---
 
-<p align="center">
-  <i>"Code, learn, iterate, repeat."</i><br/>
-  ⭐ Feel free to explore my repositories, open an issue, or connect!
-</p>
+<div align="center">
+
+`CODE · LEARN · ITERATE · REPEAT`
+
+Explore the repositories, open an issue, or connect.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,55:1E3A8A,100:020617&height=110&section=footer" alt="" />
+
+</div>
