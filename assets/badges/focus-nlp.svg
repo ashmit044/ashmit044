@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="77" height="34" viewBox="0 0 77 34" role="img" aria-label="NLP">
+  <rect x="1" y="1" width="75" height="32" rx="9" fill="#070d1a" stroke="#a78bfa" stroke-opacity="0.75"/>
+  <line x1="59" y1="1" x2="69" y2="1" stroke="#a78bfa" stroke-width="2.5"/>
+  <rect x="14" y="12" width="9" height="9" transform="rotate(45 18.5 16.5)" fill="none" stroke="#a78bfa" stroke-width="1.6"/>
+  <text x="34" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#e2e8f0">NLP</text>
+</svg>

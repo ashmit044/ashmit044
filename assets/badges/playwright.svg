@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="34" viewBox="0 0 138 34" role="img" aria-label="PLAYWRIGHT">
+  <rect x="1" y="1" width="136" height="32" rx="9" fill="#070d1a" stroke="#34d399" stroke-opacity="0.75"/>
+  <line x1="120" y1="1" x2="130" y2="1" stroke="#34d399" stroke-width="2.5"/>
+  <path d="M19 11 L25 22 H13 Z" fill="none" stroke="#34d399" stroke-width="1.6"/>
+  <text x="34" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#e2e8f0">PLAYWRIGHT</text>
+</svg>

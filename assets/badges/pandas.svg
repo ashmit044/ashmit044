@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="34" viewBox="0 0 103 34" role="img" aria-label="PANDAS">
+  <rect x="1" y="1" width="101" height="32" rx="9" fill="#070d1a" stroke="#c4b5fd" stroke-opacity="0.75"/>
+  <line x1="85" y1="1" x2="95" y2="1" stroke="#c4b5fd" stroke-width="2.5"/>
+  <circle cx="19" cy="17" r="5.5" fill="none" stroke="#c4b5fd" stroke-width="1.6"/><circle cx="19" cy="17" r="1.8" fill="#c4b5fd"/>
+  <text x="34" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#e2e8f0">PANDAS</text>
+</svg>

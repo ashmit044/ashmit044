@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="34" viewBox="0 0 103 34" role="img" aria-label="DOCKER">
+  <rect x="1" y="1" width="101" height="32" rx="9" fill="#070d1a" stroke="#38bdf8" stroke-opacity="0.75"/>
+  <line x1="85" y1="1" x2="95" y2="1" stroke="#38bdf8" stroke-width="2.5"/>
+  <rect x="13" y="11" width="11" height="11" fill="none" stroke="#38bdf8" stroke-width="1.6"/><line x1="13" y1="17" x2="24" y2="17" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="34" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#e2e8f0">DOCKER</text>
+</svg>

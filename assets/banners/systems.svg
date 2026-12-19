@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-label="EIGHT QUESTIONS. EIGHT MACHINES.">
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#0e1729"/></pattern>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.9"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="132" fill="#05070d"/>
+  <rect width="1200" height="132" fill="url(#g)"/>
+  <rect x="1" y="1" width="1198" height="130" fill="none" stroke="#1e293b"/>
+  <path d="M18 34V18h16M1166 18h16v16M1182 98v16h-16M34 114H18V98" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.7"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="48" y="40" font-size="11" letter-spacing="5" fill="#22d3ee">▸ MODULES</text>
+    <text x="46" y="78" font-size="31" font-weight="700" letter-spacing="1.5" fill="#f8fafc">EIGHT QUESTIONS.</text>
+    <text x="46" y="110" font-size="31" font-weight="700" letter-spacing="1.5" fill="#94a3b8">EIGHT MACHINES.</text>
+  </g>
+  <rect x="48" y="120" width="420" height="2" fill="url(#fade)"/>
+  <g fill="none" stroke="#155e75" stroke-width="1.6">
+    <path d="M700 66 H820 L860 34 H980"/><path d="M700 66 H800 L850 98 H1010"/>
+    <path d="M860 34 V66 H1080"/><path d="M850 98 V66"/>
+    <g stroke-dasharray="4 6"><path d="M700 66 H1120"><animate attributeName="stroke-dashoffset" values="0;-40" dur="2.8s" repeatCount="indefinite"/></path></g>
+  </g>
+  <g fill="#05070d" stroke-width="2">
+    <circle cx="700" cy="66" r="6" stroke="#22d3ee"/><circle cx="980" cy="34" r="5" stroke="#4ade80"/>
+    <circle cx="1010" cy="98" r="5" stroke="#a78bfa"/><circle cx="1080" cy="66" r="5" stroke="#facc15"/>
+    <circle cx="860" cy="66" r="4" stroke="#fb7185"/>
+  </g>
+</svg>

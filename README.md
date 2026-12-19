@@ -4,6 +4,14 @@
 
 <sub><a href="#systems">SYSTEMS</a> &nbsp;·&nbsp; <a href="#operating-principles">PRINCIPLES</a> &nbsp;·&nbsp; <a href="#stack">STACK</a></sub>
 
+<br /><br />
+
+<img src="assets/badges/focus-ai-ml.svg" alt="AI / ML" />
+<img src="assets/badges/focus-nlp.svg" alt="NLP" />
+<img src="assets/badges/focus-rag.svg" alt="RAG systems" />
+<img src="assets/badges/focus-python.svg" alt="Python" />
+<img src="assets/badges/focus-open-source.svg" alt="Open source" />
+
 </div>
 
 I'm a Computer Science (AI & ML) student in India. Most of my projects start with the same irritation: a model gives an answer, but not the reason. So I keep building the version that shows its work — citations, decision paths, the exact words that tipped a classification, the last cent in a split bill.
@@ -13,6 +21,8 @@ Lately that means retrieval-augmented generation, NLP, and model interpretabilit
 <img width="100%" src="assets/signal.svg" alt="Signal path: input, retrieve, reason, cite, answer" />
 
 ## Systems
+
+<img width="100%" src="assets/banners/systems.svg" alt="Eight questions. Eight machines." />
 
 Each one starts as a question. Expand a module to see how it answers.
 
@@ -98,6 +108,8 @@ Splits restaurant bills down to the last cent, including uneven shares. Rounding
 
 ## Operating principles
 
+<img width="100%" src="assets/banners/principles.svg" alt="Rules the systems obey" />
+
 > **Citations over confidence.** If a system can't point to its evidence, it's guessing with good posture.
 
 > **Small and runnable beats grand and theoretical.** A CLI that works today teaches more than an architecture diagram.
@@ -108,13 +120,32 @@ Splits restaurant bills down to the last cent, including uneven shares. Rounding
 
 ## Stack
 
+<img width="100%" src="assets/banners/stack.svg" alt="Tools in orbit" />
+
+<div align="center">
+
+<img src="assets/badges/pytorch.svg" alt="PyTorch" />
+<img src="assets/badges/scikit-learn.svg" alt="Scikit-Learn" />
+<img src="assets/badges/faiss.svg" alt="FAISS" />
+<img src="assets/badges/pandas.svg" alt="Pandas" />
+<img src="assets/badges/streamlit.svg" alt="Streamlit" />
+
+<br />
+
+<img src="assets/badges/typescript.svg" alt="TypeScript" />
+<img src="assets/badges/playwright.svg" alt="Playwright" />
+<img src="assets/badges/docker.svg" alt="Docker" />
+<img src="assets/badges/github-actions.svg" alt="GitHub Actions" />
+<img src="assets/badges/sql.svg" alt="SQL" />
+
+</div>
+
 ```text
-models      PyTorch · Scikit-Learn · Sentence-Transformers
-retrieval   FAISS · BM25 · PyMuPDF
-interfaces  Streamlit · Typer · Rich
-data        Pandas · NumPy · NetworkX · Plotly · Matplotlib
-shipping    Docker · GitHub Actions · Git
-also        Python 3.12+ · SQL · HTML/CSS · TypeScript · Playwright
+models      Sentence-Transformers · Naive Bayes · Decision Trees
+retrieval   BM25 · PyMuPDF
+interfaces  Typer · Rich · HTML/CSS
+data        NumPy · NetworkX · Plotly · Matplotlib
+also        Python 3.12+ · Git
 ```
 
 ---
