@@ -1,8 +1,6 @@
-# 👋 Hi there, I'm Ashmit!
+# Hi, I'm Ashmit
 
-<p align="left">
-  <b>Computer Science (AI & ML) Student 🎓 | Open-Source Enthusiast 🚀 | Python Developer 🐍</b>
-</p>
+**Computer Science (AI & ML) student building practical Python, machine-learning, and RAG tools.**
 
 <p align="left">
   <a href="https://github.com/ashmit044"><img src="https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-blue?style=flat-square&logo=python&logoColor=white" alt="Focus AI/ML" /></a>
@@ -10,18 +8,9 @@
   <a href="https://github.com/ashmit044"><img src="https://img.shields.io/badge/Status-Actively%20Building%20%26%20Learning-green?style=flat-square" alt="Status" /></a>
 </p>
 
----
+I like taking ideas from papers and core CS concepts and turning them into things you can actually run — interactive web apps, CLIs, and small developer tools. My current focus is machine learning, natural language processing, and retrieval-augmented generation, and I'm actively learning about vector database optimization, attention mechanisms, and model interpretability.
 
-## 👨‍💻 About Me
-
-I am a passionate **Computer Science & Engineering (AI & ML)** student dedicated to building clean, practical Python applications, machine learning tools, and NLP systems. 
-
-- 🎓 **Focus Area:** Machine Learning, Natural Language Processing, & Retrieval-Augmented Generation (RAG)
-- 💻 **Primary Stack:** Python, Scikit-Learn, PyTorch, Streamlit, FAISS, Sentence-Transformers, Pandas, NumPy
-- 🎯 **Currently Learning:** Vector Database Optimizations, Attention Mechanisms, & Model Interpretability
-- ⚡ **Fun Fact:** I love taking core CS algorithms and paper concepts and turning them into interactive web apps and CLI utilities!
-
----
+**Primary stack:** Python · Scikit-Learn · PyTorch · Streamlit · FAISS · Sentence-Transformers · Pandas · NumPy
 
 ## 📂 Categorized Portfolio Projects
 
